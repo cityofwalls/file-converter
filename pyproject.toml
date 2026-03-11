@@ -1,0 +1,9 @@
+[project]
+name = "file-converter"
+version = "0.1.0"
+description = "CLI tool for converting file formats"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow",
+    "pillow-heif",
+]
